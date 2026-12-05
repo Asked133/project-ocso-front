@@ -54,3 +54,5 @@ const LocationsPage = async ({ searchParams }: { searchParams: Promise<{ [key: s
         </div>
     );
 };
+
+export default LocationsPage;
