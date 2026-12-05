@@ -1,3 +1,5 @@
+"use client";
+
 import registerEmployee from "@/actions/users/register-employee";
 import { Button, Input } from "@heroui/react";
 import { generate } from "generate-password";
